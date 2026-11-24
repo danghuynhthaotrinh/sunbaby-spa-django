@@ -4,15 +4,25 @@ from django.contrib.auth.decorators import login_required
 from django.contrib import messages
 from django.db.models import Q
 from .models import User
-
+from django.core.exceptions import PermissionDenied
+from .permissions import has_module, home_url_for
 # Kiểm tra quyền Quản lý / Admin (BR1: Chỉ Quản lý và Admin mới có quyền quản trị tài khoản)
 def is_admin_user(user):
-    return user.is_authenticated and (user.is_superuser or user.role in ['QUAN_LY', 'ADMIN'])
+    return has_module(user, 'accounts')
 
+def permission_denied_view(request, exception=None):
+    if not request.user.is_authenticated:
+        return redirect('login')
+    return render(request, 'accounts/no_permission.html', status=403)
+
+def home_redirect(request):
+    if not request.user.is_authenticated:
+        return redirect('login')
+    return redirect(home_url_for(request.user))
 # UC_0: Đăng nhập hệ thống
 def login_view(request):
     if request.user.is_authenticated:
-        return redirect('/management/dashboard/')
+        return redirect(home_url_for(request.user))
 
     if request.method == 'POST':
         username = request.POST.get('username', '').strip()
@@ -36,13 +46,15 @@ def login_view(request):
             messages.error(request, f"Tài khoản của bạn đã bị khóa{reason}. Vui lòng liên hệ Quản lý.")
             return render(request, 'accounts/login.html')
 
-        # Đăng nhập thành công -> Cấp phiên và chuyển hướng vào Dashboard tổng quan
+        # Đăng nhập thành công -> chuyển về trang chính theo vai trò
         login(request, user)
         messages.success(request, f"Xin chào {user.full_name or user.username}!")
-        return redirect('/management/dashboard/')
+        next_url = request.GET.get('next', '')
+        if next_url.startswith('/') and not next_url.startswith('//'):
+            return redirect(next_url)
+        return redirect(home_url_for(user))
 
     return render(request, 'accounts/login.html')
-
 # Đăng xuất hệ thống
 def logout_view(request):
     logout(request)
@@ -52,8 +64,7 @@ def logout_view(request):
 @login_required(login_url='login')
 def user_list_view(request):
     if not is_admin_user(request.user):
-        messages.error(request, "Bạn không đủ quyền truy cập")
-        return render(request, 'accounts/no_permission.html')
+        raise PermissionDenied
 
     users = User.objects.all().order_by('-date_joined')
 
@@ -84,8 +95,7 @@ def user_list_view(request):
 @login_required(login_url='login')
 def user_create_view(request):
     if not is_admin_user(request.user):
-        messages.error(request, "Bạn không đủ quyền truy cập")
-        return render(request, 'accounts/no_permission.html')
+        raise PermissionDenied
 
     creatable_roles = [
         ('QUAN_LY', 'Quản lý (QUAN_LY)'),
@@ -128,9 +138,7 @@ def user_create_view(request):
 @login_required(login_url='login')
 def user_detail_view(request, user_id):
     if not is_admin_user(request.user):
-        messages.error(request, "Bạn không đủ quyền truy cập")
-        return render(request, 'accounts/no_permission.html')
-
+        raise PermissionDenied
     target_user = User.objects.filter(pk=user_id).first()
     if not target_user:
         messages.error(request, "Tài khoản không còn tồn tại.")

@@ -1,10 +1,19 @@
 {% extends 'base.html' %}
 {% block content %}
 <div class="container py-5 text-center">
-    <div class="alert alert-danger d-inline-block p-4 shadow-sm">
-        <h4 class="fw-bold mb-2">🚫 Bạn không đủ quyền truy cập</h4>
-        <p class="mb-3">Chức năng quản trị tài khoản chỉ dành riêng cho Admin (BR1).</p>
-        <a href="{% url 'dashboard' %}" class="btn btn-secondary">Quay về Bảng điều khiển</a>
+    <div class="alert alert-danger d-inline-block p-4 shadow-sm" style="border-radius: 16px; max-width: 560px;">
+        <h4 class="fw-bold mb-2">🚫 Không có quyền truy cập</h4>
+        <p class="mb-3">
+            Tài khoản <strong>{{ request.user.username }}</strong>
+            ({{ request.user.get_role_display|default:"Nhân viên" }})
+            không có quyền sử dụng chức năng này.<br>
+            Vui lòng liên hệ Quản lý nếu bạn cần được cấp quyền.
+        </p>
+        <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <a href="javascript:history.back()" class="btn btn-outline-secondary">← Quay lại</a>
+            <a href="{{ home_url|default:'/' }}" class="btn btn-warning">🏠 Về trang chính của tôi</a>
+            <a href="{% url 'logout' %}" class="btn btn-danger">🚪 Đăng xuất để đổi tài khoản</a>
+        </div>
     </div>
 </div>
 {% endblock %}

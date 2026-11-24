@@ -15,7 +15,7 @@
 <div class="inv-topbar">
     <div style="display: flex; align-items: center;">
         <a href="javascript:history.back()" class="inv-top-btn">← Quay lại</a>
-        <a href="/management/dashboard/" class="inv-top-btn">🏠 Trang chủ</a>
+        <a href="{{ home_url|default:'/' }}" class="inv-top-btn">🏠 Trang chủ</a>
         <div style="width: 1px; height: 34px; background: #B8862F; margin: 0 14px;"></div>
         <div class="inv-brand-box">
             <img src="{% static 'images/logo (3).png' %}" alt="Sunbaby Logo">

@@ -5,24 +5,12 @@
 /* Toàn bộ class có tiền tố sb- và nằm trong .sb để KHÔNG xung đột với Bootstrap của base.html */
 .sb{--gold:#D4A64F;--gold-2:#DDA544;--brown:#8A5A00;--brown-d:#5E3D05;--ink:#3B2A10;--muted:#7A6A4F;--eyebrow:#9A6A12;
   --cream:#FFF6E7;--bar:#F5E6C2;--card:#FFFDF8;--line:#EBDDB8;--ok:#1C8A55;--okbg:#E2F4E9;--bad:#C0283C;--badbg:#FDE6E9;--warn:#B45309;--warnbg:#FFEFCF;
-  background:var(--cream);margin:-1.5rem;min-height:100vh;color:var(--ink);padding-bottom:48px}
+  background:var(--cream);min-height:100vh;color:var(--ink);padding-bottom:48px}
 .sb *{box-sizing:border-box}
 .sb h1,.sb h2,.sb h3{color:var(--ink);margin:0}
 .sb a{text-decoration:none}
 
-/* ---- thanh vàng trên cùng: nút quay lại ở góc TRÁI ---- */
-.sb-top{background:var(--gold);padding:14px 32px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.sb-nav{display:flex;gap:8px}
-.sb-back{background:rgba(255,255,255,.38);border:0;color:var(--brown-d);padding:8px 14px;border-radius:12px;cursor:pointer;font:inherit;font-size:13.5px;font-weight:600}
-.sb-back:hover{background:rgba(255,255,255,.65);color:var(--brown-d)}
-.sb-brand{display:flex;align-items:center;gap:14px;margin-left:10px;padding-left:18px;border-left:1px solid rgba(94,61,5,.35)}
-.sb-brand img{height:38px;width:auto;object-fit:contain;border-radius:6px;background:rgba(255,255,255,.2);padding:2px 4px}
-.sb-brand b{display:block;letter-spacing:.14em;font-size:13px;color:var(--brown-d)}
-.sb-brand small{display:block;letter-spacing:.08em;font-size:11px;color:rgba(94,61,5,.8)}
-.sb-user{margin-left:auto;font-size:12.5px;color:var(--brown-d)}
-
 .sb-main{padding:0 32px;max-width:1500px}
-/* ---- thanh 5 tab dạng viên thuốc ---- */
 .sb-tabs{background:var(--bar);border-radius:26px;padding:7px 9px;margin:26px 0 24px;display:flex;gap:4px;flex-wrap:wrap}
 .sb-tabs a{padding:9px 18px;border-radius:22px;color:var(--ink);font-size:14.5px;font-weight:500;white-space:nowrap}
 .sb-tabs a:hover{background:rgba(255,255,255,.55)}
@@ -125,18 +113,8 @@
 </style>
 
 <div class="sb">
-  <header class="sb-top">
-    <!-- Nút quay lại / trang chủ ở góc trên bên TRÁI -->
-    <div class="sb-nav">
-      <button type="button" class="sb-back" onclick="if(document.referrer){history.back()}else{location.href='{% url 'shifts:dashboard' %}'}">← Quay lại</button>
-      <a class="sb-back" href="/management/dashboard/">🏠 Trang chủ</a>
-    </div>
-    <div class="sb-brand">
-      <img src="{% static 'images/logo (3).png' %}" alt="Sunbaby Spa">
-      <div><b>ĐIỀU PHỐI CA DỊCH VỤ</b><small>SUN BABY · SERVICE OPERATIONS</small></div>
-    </div>
-    <div class="sb-user">👤 {{ request.user.username }}</div>
-  </header>
+{% url 'shifts:dashboard' as sh_home %}
+{% include "partials/topbar.html" with title="ĐIỀU PHỐI CA DỊCH VỤ" subtitle="SUN BABY · SERVICE OPERATIONS" fallback=sh_home %}
 
   <div class="sb-main">
     <nav class="sb-tabs">

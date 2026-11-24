@@ -70,7 +70,7 @@
 
     <div class="uc6-body">
         <div class="uc6-pill-nav">
-            {% if request.user.role == 'ADMIN' or request.user.role == 'MANAGER' or request.user.is_superuser %}
+            {% if can.management %}
                 <a href="{% url 'uc6_dashboard' %}" class="uc6-pill-link {% if active_tab == 'dashboard' %}active{% endif %}">📊 Dashboard</a>
                 <a href="{% url 'damage_create' %}" class="uc6-pill-link {% if active_tab == 'create' %}active{% endif %}">📝 Tạo phiếu báo hỏng</a>
                 <a href="{% url 'damage_review_list' %}" class="uc6-pill-link {% if active_tab == 'review' %}active{% endif %}">✅ Duyệt phiếu báo hỏng</a>

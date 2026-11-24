@@ -1,5 +1,5 @@
+from accounts.permissions import has_module
 from functools import wraps
-
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied
@@ -8,7 +8,6 @@ from django.db import transaction
 from django.db.models import Q
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
-
 from inventory.models import Item
 from .forms import BOMFormSet, DonGiaVonForm, ServicePackageForm
 from .models import ServicePackage
@@ -19,9 +18,7 @@ def vnd(x):
 
 
 def la_quan_ly(user):
-    # TODO: sửa theo cách UC_0 của nhóm bạn phân vai trò
-    return user.is_superuser or user.groups.filter(name="Quản lý").exists()
-
+    return has_module(user, "services")
 
 def quan_ly_required(view):                       # BR1: chỉ Quản lý
     @wraps(view)

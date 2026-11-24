@@ -11,15 +11,14 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
 from .forms import ItemForm, SupplierForm, ReceiptForm, ReceiptDetailFormSet
 from .models import Item, Supplier, GoodsReceipt, GoodsReceiptDetail, TheKho, CATEGORIES
-
+from accounts.permissions import has_module
 def access(view):
     @login_required
     def wrapped(request, *args, **kwargs):
-        if getattr(request.user, "role", "") not in ("MANAGER", "ADMIN"):
+        if not has_module(request.user, "inventory"):
             raise PermissionDenied
         return view(request, *args, **kwargs)
     return wrapped
-
 @access
 def inventory_home(request):
     items = Item.objects.select_related("supplier").all()

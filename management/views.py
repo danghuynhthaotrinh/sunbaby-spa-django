@@ -10,11 +10,10 @@ from django.utils import timezone
 from .models import DamageReport, PurchaseOrder, PurchaseOrderDetail
 from inventory.models import Item, Supplier, TheKho
 from operations.models import LinenItem
-
+from accounts.permissions import has_module, home_url_for
 
 def is_manager_or_admin(user):
-    return user.is_authenticated and (user.role in ['ADMIN', 'MANAGER'] or user.is_superuser)
-
+    return has_module(user, 'management')
 
 def deny_access(request):
     messages.error(request, "Bạn không đủ quyền truy cập")
@@ -26,11 +25,7 @@ def deny_access(request):
 @login_required(login_url='login')
 def management_entry(request):
     """UC_6: Điểm vào menu Báo hỏng & Điều hành - Điều hướng theo vai trò"""
-    if is_manager_or_admin(request.user):
-        return redirect('uc6_dashboard')
-    return redirect('damage_create')
-
-
+    return redirect(home_url_for(request.user))
 # ==========================================
 # UC_6.1: TẠO PHIẾU BÁO HỎNG (Mọi vai trò)
 # ==========================================

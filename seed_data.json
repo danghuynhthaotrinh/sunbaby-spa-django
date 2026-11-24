@@ -1,0 +1,1697 @@
+{
+ "categories": [
+  {
+   "code": "CAT-OIL",
+   "name": "Tinh dầu & Kem mỹ phẩm",
+   "description": "Vật tư tiêu hao dạng lỏng/kem, quản lý theo ml/gram và hạn dùng."
+  },
+  {
+   "code": "CAT-LIN",
+   "name": "Đồ vải luân chuyển (Linen)",
+   "description": "Tài sản luân chuyển tuần hoàn (Sạch - Bẩn - Giặt ủi)."
+  },
+  {
+   "code": "CAT-DIS",
+   "name": "Vật tư tiêu hao 1 lần",
+   "description": "Dùng một lần rồi hủy (quần giấy, mút rửa mặt, bông cồn)."
+  },
+  {
+   "code": "CAT-BEA",
+   "name": "Phụ liệu Chăm sóc chuyên sâu",
+   "description": "Vật tư dùng cho Nails, Mi, Chà gót, Ráy tai."
+  },
+  {
+   "code": "CAT-FNB",
+   "name": "Đồ uống & Tiếp đón",
+   "description": "Trà thảo mộc, mứt gừng phục vụ trước/sau dịch vụ."
+  }
+ ],
+ "suppliers": [
+  {
+   "code": "NCC-01",
+   "name": "Công ty Tinh dầu Thảo dược Miền Trung",
+   "supplier_type": "Tinh dầu, kem massage, thảo mộc",
+   "phone": "0905 123 456",
+   "address": "Q. Hải Châu, Đà Nẵng"
+  },
+  {
+   "code": "NCC-02",
+   "name": "Tổng kho Đồ vải & Dệt may Khách sạn Danang",
+   "supplier_type": "Khăn bông, trang phục spa lụa",
+   "phone": "0914 987 654",
+   "address": "Q. Thanh Khê, Đà Nẵng"
+  },
+  {
+   "code": "NCC-03",
+   "name": "Xưởng Giặt ủi Công nghiệp Sạch Nhanh",
+   "supplier_type": "Dịch vụ giặt sấy hấp đồ vải",
+   "phone": "0988 555 777",
+   "address": "Q. Sơn Trà, Đà Nẵng"
+  },
+  {
+   "code": "NCC-04",
+   "name": "Phụ liệu Thẩm mỹ & Nails Beauty Pro",
+   "supplier_type": "Phụ liệu mi, móng, vật tư 1 lần",
+   "phone": "0935 222 333",
+   "address": "Q. Ngũ Hành Sơn, Đà Nẵng"
+  }
+ ],
+ "items": [
+  {
+   "sku": "OIL-01",
+   "name": "Tinh dầu bưởi massage body",
+   "category": "CAT-OIL",
+   "import_unit": "Can 5 Lít",
+   "standard_unit": "ml",
+   "conversion_rate": 5000,
+   "import_price": 1500000,
+   "cost_per_unit": 300,
+   "min_stock": 2000,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 24965
+  },
+  {
+   "sku": "OIL-02",
+   "name": "Tinh dầu gừng trị liệu cổ gáy",
+   "category": "CAT-OIL",
+   "import_unit": "Chai 1 Lít",
+   "standard_unit": "ml",
+   "conversion_rate": 1000,
+   "import_price": 650000,
+   "cost_per_unit": 650,
+   "min_stock": 500,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 9895
+  },
+  {
+   "sku": "OIL-03",
+   "name": "Kem massage dưỡng ẩm cao cấp",
+   "category": "CAT-OIL",
+   "import_unit": "Hũ 1 kg",
+   "standard_unit": "gram",
+   "conversion_rate": 1000,
+   "import_price": 350000,
+   "cost_per_unit": 350,
+   "min_stock": 800,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "SCR-01",
+   "name": "Muối thảo dược ngâm chân",
+   "category": "CAT-OIL",
+   "import_unit": "Gói 1 kg",
+   "standard_unit": "gram",
+   "conversion_rate": 1000,
+   "import_price": 80000,
+   "cost_per_unit": 80,
+   "min_stock": 2000,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "SCR-02",
+   "name": "Kem tẩy tế bào chết body cà phê",
+   "category": "CAT-OIL",
+   "import_unit": "Hũ 1 kg",
+   "standard_unit": "gram",
+   "conversion_rate": 1000,
+   "import_price": 400000,
+   "cost_per_unit": 400,
+   "min_stock": 1000,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "SHA-01",
+   "name": "Dầu gội bồ kết thảo dược",
+   "category": "CAT-OIL",
+   "import_unit": "Can 5 Lít",
+   "standard_unit": "ml",
+   "conversion_rate": 5000,
+   "import_price": 600000,
+   "cost_per_unit": 120,
+   "min_stock": 3000,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "SHA-02",
+   "name": "Dầu xả dưỡng tóc collagen",
+   "category": "CAT-OIL",
+   "import_unit": "Can 5 Lít",
+   "standard_unit": "ml",
+   "conversion_rate": 5000,
+   "import_price": 750000,
+   "cost_per_unit": 150,
+   "min_stock": 3000,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "LIN-01",
+   "name": "Khăn trải giường lớn (70x140cm)",
+   "category": "CAT-LIN",
+   "import_unit": "Thùng 50 cái",
+   "standard_unit": "Cái",
+   "conversion_rate": 50,
+   "import_price": 3250000,
+   "cost_per_unit": 65000,
+   "min_stock": 120,
+   "is_linen": true,
+   "supplier": "NCC-02",
+   "clean_stock": 248
+  },
+  {
+   "sku": "LIN-02",
+   "name": "Khăn quấn đầu / lau (35x75cm)",
+   "category": "CAT-LIN",
+   "import_unit": "Thùng 100 cái",
+   "standard_unit": "Cái",
+   "conversion_rate": 100,
+   "import_price": 2500000,
+   "cost_per_unit": 25000,
+   "min_stock": 200,
+   "is_linen": true,
+   "supplier": "NCC-02",
+   "clean_stock": 495
+  },
+  {
+   "sku": "LIN-03",
+   "name": "Bộ quần áo massage lụa",
+   "category": "CAT-LIN",
+   "import_unit": "Kiện 50 bộ",
+   "standard_unit": "Bộ",
+   "conversion_rate": 50,
+   "import_price": 6000000,
+   "cost_per_unit": 120000,
+   "min_stock": 100,
+   "is_linen": true,
+   "supplier": "NCC-02",
+   "clean_stock": 49
+  },
+  {
+   "sku": "DIS-01",
+   "name": "Quần lót giấy mặc 1 lần",
+   "category": "CAT-DIS",
+   "import_unit": "Bịch 50 cái",
+   "standard_unit": "Cái",
+   "conversion_rate": 50,
+   "import_price": 100000,
+   "cost_per_unit": 2000,
+   "min_stock": 200,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 998
+  },
+  {
+   "sku": "DIS-02",
+   "name": "Mút rửa mặt bọt biển",
+   "category": "CAT-DIS",
+   "import_unit": "Gói 12 cái",
+   "standard_unit": "Cái",
+   "conversion_rate": 12,
+   "import_price": 36000,
+   "cost_per_unit": 3000,
+   "min_stock": 50,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "DIS-03",
+   "name": "Bông tẩy trang / miếng đắp",
+   "category": "CAT-DIS",
+   "import_unit": "Túi 500 miếng",
+   "standard_unit": "Miếng",
+   "conversion_rate": 500,
+   "import_price": 75000,
+   "cost_per_unit": 150,
+   "min_stock": 300,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "DIS-04",
+   "name": "Gói thảo dược xông hơi khô",
+   "category": "CAT-DIS",
+   "import_unit": "Bịch 20 gói",
+   "standard_unit": "Gói",
+   "conversion_rate": 20,
+   "import_price": 240000,
+   "cost_per_unit": 12000,
+   "min_stock": 30,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 0
+  },
+  {
+   "sku": "BEA-01",
+   "name": "Lưỡi chà gót chân inox 1 lần",
+   "category": "CAT-BEA",
+   "import_unit": "Hộp 100 cái",
+   "standard_unit": "Cái",
+   "conversion_rate": 100,
+   "import_price": 400000,
+   "cost_per_unit": 4000,
+   "min_stock": 60,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "BEA-02",
+   "name": "Bộ que ráy tai tiệt trùng",
+   "category": "CAT-BEA",
+   "import_unit": "Gói 50 bộ",
+   "standard_unit": "Bộ",
+   "conversion_rate": 50,
+   "import_price": 250000,
+   "cost_per_unit": 5000,
+   "min_stock": 50,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "BEA-03",
+   "name": "Mặt nạ collagen làm dịu da",
+   "category": "CAT-BEA",
+   "import_unit": "Hộp 20 miếng",
+   "standard_unit": "Miếng",
+   "conversion_rate": 20,
+   "import_price": 200000,
+   "cost_per_unit": 10000,
+   "min_stock": 40,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "BEA-04",
+   "name": "Cặp mi nối lụa tự nhiên",
+   "category": "CAT-BEA",
+   "import_unit": "Hộp 10 cặp",
+   "standard_unit": "Cặp",
+   "conversion_rate": 10,
+   "import_price": 180000,
+   "cost_per_unit": 18000,
+   "min_stock": 20,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "BEA-05",
+   "name": "Nước rửa / sơn gel móng",
+   "category": "CAT-BEA",
+   "import_unit": "Chai 15 ml",
+   "standard_unit": "Lượt",
+   "conversion_rate": 15,
+   "import_price": 120000,
+   "cost_per_unit": 8000,
+   "min_stock": 30,
+   "is_linen": false,
+   "supplier": "NCC-04",
+   "clean_stock": 0
+  },
+  {
+   "sku": "FNB-01",
+   "name": "Gói trà thảo mộc tiếp đón",
+   "category": "CAT-FNB",
+   "import_unit": "Hộp 100 gói",
+   "standard_unit": "Gói",
+   "conversion_rate": 100,
+   "import_price": 200000,
+   "cost_per_unit": 2000,
+   "min_stock": 150,
+   "is_linen": false,
+   "supplier": "NCC-01",
+   "clean_stock": 899
+  }
+ ],
+ "users": [
+  {
+   "staff_code": "NV001",
+   "username": "khanhnhi.ql",
+   "full_name": "Lê Thị Khánh Nhi",
+   "phone": "0905123401",
+   "email": "khanhnhi@sunbabyspa.vn",
+   "position": "Giám đốc điều hành",
+   "department": "Ban Quản lý",
+   "role": "QUAN_LY",
+   "duties": "Điều hành chung, kiểm soát ngân sách mua sắm, phê duyệt xuất/nhập lớn",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV002",
+   "username": "minhtuan.ql",
+   "full_name": "Trần Minh Tuấn",
+   "phone": "0905123402",
+   "email": "minhtuan@sunbabyspa.vn",
+   "position": "Quản lý vận hành",
+   "department": "Ban Quản lý",
+   "role": "QUAN_LY",
+   "duties": "Giám sát vận hành ca, duyệt định mức vật tư, theo dõi báo cáo hao hụt",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV003",
+   "username": "vanduc.kho",
+   "full_name": "Hoàng Văn Đức",
+   "phone": "0905123403",
+   "email": "vanduc.kho@sunbabyspa.vn",
+   "position": "Trưởng bộ phận Kho",
+   "department": "Kho & Thu mua",
+   "role": "THU_KHO",
+   "duties": "Tìm kiếm NCC, quản lý định mức tồn kho, chịu trách nhiệm số liệu kho",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV004",
+   "username": "thilan.kho",
+   "full_name": "Nguyễn Thị Lan",
+   "phone": "0905123404",
+   "email": "thilan.kho@sunbabyspa.vn",
+   "position": "Nhân viên Thủ kho",
+   "department": "Kho & Thu mua",
+   "role": "THU_KHO",
+   "duties": "Lập phiếu nhập kho từ NCC, xuất cấp vật tư cho các bộ phận",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV005",
+   "username": "maiphuong.lt",
+   "full_name": "Võ Thị Mai Phương",
+   "phone": "0905123405",
+   "email": "maiphuong@sunbabyspa.vn",
+   "position": "Trưởng nhóm Lễ tân",
+   "department": "Lễ tân",
+   "role": "LE_TAN",
+   "duties": "Điều phối ca khách, quản lý hàng bán lẻ, duyệt xuất đồ uống/bánh",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV006",
+   "username": "quynhchi.lt",
+   "full_name": "Đặng Quỳnh Chi",
+   "phone": "0905123406",
+   "email": "quynhchi@sunbabyspa.vn",
+   "position": "Nhân viên Lễ tân",
+   "department": "Lễ tân",
+   "role": "LE_TAN",
+   "duties": "Tiếp đón khách, kích hoạt trừ kho 1-chạm theo ca, bán lẻ sản phẩm",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV007",
+   "username": "baongoc.lt",
+   "full_name": "Phạm Bảo Ngọc",
+   "phone": "0905123407",
+   "email": "baongoc@sunbabyspa.vn",
+   "position": "Nhân viên Lễ tân",
+   "department": "Lễ tân",
+   "role": "LE_TAN",
+   "duties": "Tiếp nhận khách, xuất bánh kẹo/trà hoa phục vụ khách chờ",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV008",
+   "username": "thibay.gu",
+   "full_name": "Nguyễn Thị Bảy",
+   "phone": "0905123408",
+   "email": "thibay@sunbabyspa.vn",
+   "position": "Trưởng nhóm Giặt ủi",
+   "department": "Giặt ủi & Tạp vụ",
+   "role": "GIAT_UI",
+   "duties": "Quản lý luân chuyển đồ vải, kiểm đếm khăn sạch, quản lý hóa phẩm",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV009",
+   "username": "thihoa.gu",
+   "full_name": "Lê Thị Hoa",
+   "phone": "0905123409",
+   "email": "thihoa@sunbabyspa.vn",
+   "position": "Nhân viên Giặt ủi",
+   "department": "Giặt ủi & Tạp vụ",
+   "role": "GIAT_UI",
+   "duties": "Thu gom khăn bẩn sau ca, vận hành giặt hấp tiệt trùng, hoàn kho khăn sạch",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV010",
+   "username": "thutrang.ktv",
+   "full_name": "Bùi Thu Trang",
+   "phone": "0905123410",
+   "email": "thutrang@sunbabyspa.vn",
+   "position": "Kỹ thuật viên trưởng",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp làm dịch vụ, nhận vật tư tiêu hao, kiểm soát tay nghề KTV",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV011",
+   "username": "haiyen.ktv",
+   "full_name": "Đỗ Hải Yến",
+   "phone": "0905123411",
+   "email": "haiyen@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV012",
+   "username": "kieuoanh.ktv",
+   "full_name": "Nguyễn Kiều Oanh",
+   "phone": "0905123412",
+   "email": "kieuoanh@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV013",
+   "username": "thaomy.ktv",
+   "full_name": "Vũ Thảo My",
+   "phone": "0905123413",
+   "email": "thaomy@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV014",
+   "username": "thuylinh.ktv",
+   "full_name": "Phan Thùy Linh",
+   "phone": "0905123414",
+   "email": "thuylinh@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV015",
+   "username": "kimngan.ktv",
+   "full_name": "Dương Kim Ngân",
+   "phone": "0905123415",
+   "email": "kimngan@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV016",
+   "username": "myduyen.ktv",
+   "full_name": "Trịnh Mỹ Duyên",
+   "phone": "0905123416",
+   "email": "myduyen@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV017",
+   "username": "thuctrinh.ktv",
+   "full_name": "Lâm Thục Trinh",
+   "phone": "0905123417",
+   "email": "thuctrinh@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV018",
+   "username": "ngocanh.ktv",
+   "full_name": "Hoàng Ngọc Ánh",
+   "phone": "0905123418",
+   "email": "ngocanh@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV019",
+   "username": "camtu.ktv",
+   "full_name": "Đinh Cẩm Tú",
+   "phone": "0905123419",
+   "email": "camtu@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV020",
+   "username": "dieuhuong.ktv",
+   "full_name": "Đoàn Diệu Hương",
+   "phone": "0905123420",
+   "email": "dieuhuong@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV021",
+   "username": "phuongthao.ktv",
+   "full_name": "Tạ Phương Thảo",
+   "phone": "0905123421",
+   "email": "phuongthao@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV022",
+   "username": "baotram.ktv",
+   "full_name": "Lý Bảo Trâm",
+   "phone": "0905123422",
+   "email": "baotram@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV023",
+   "username": "myuyen.ktv",
+   "full_name": "Châu Mỹ Uyên",
+   "phone": "0905123423",
+   "email": "myuyen@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  },
+  {
+   "staff_code": "NV024",
+   "username": "quynhnga.ktv",
+   "full_name": "Nguyễn Quỳnh Nga",
+   "phone": "0905123424",
+   "email": "quynhnga@sunbabyspa.vn",
+   "position": "Kỹ thuật viên Spa",
+   "department": "Kỹ thuật viên",
+   "role": "KTV",
+   "duties": "Trực tiếp sử dụng tinh dầu, kem massage, đồ dùng 1 lần phục vụ khách",
+   "is_active": true
+  }
+ ],
+ "services": [
+  {
+   "service_code": "SV-FB-060",
+   "group": "Massage Full Body",
+   "name": "Massage Full Body Thảo Dược",
+   "duration_minutes": 60,
+   "retail_price": 500000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 8500,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FB-090",
+   "group": "Massage Full Body",
+   "name": "Massage Full Body Thảo Dược & Đá Nóng",
+   "duration_minutes": 90,
+   "retail_price": 680000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 13250,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FB-120",
+   "group": "Massage Full Body",
+   "name": "Massage Full Body Chuyên Sâu Toàn Diện",
+   "duration_minutes": 120,
+   "retail_price": 850000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 16500,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FB-180",
+   "group": "Massage Full Body",
+   "name": "Massage Full Body Hoàng Gia",
+   "duration_minutes": 180,
+   "retail_price": 1250000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 22000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FT-060",
+   "group": "Massage Foot",
+   "name": "Massage Foot Thư Giãn",
+   "duration_minutes": 60,
+   "retail_price": 420000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 11400,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FT-090",
+   "group": "Massage Foot",
+   "name": "Massage Foot & Ngâm Chân Muối Khoáng",
+   "duration_minutes": 90,
+   "retail_price": 580000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 14800,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FT-120",
+   "group": "Massage Foot",
+   "name": "Massage Foot & Bấm Huyệt Chuyên Sâu",
+   "duration_minutes": 120,
+   "retail_price": 720000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 18000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-FT-180",
+   "group": "Massage Foot",
+   "name": "Massage Foot Thượng Hạng Toàn Diện",
+   "duration_minutes": 180,
+   "retail_price": 1050000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 24500,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-TH-060",
+   "group": "Massage Thái",
+   "name": "Massage Cổ Truyền Thái Lan",
+   "duration_minutes": 60,
+   "retail_price": 520000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 2000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-TH-090",
+   "group": "Massage Thái",
+   "name": "Massage Thái Kéo Giãn Cơ Chuyên Sâu",
+   "duration_minutes": 90,
+   "retail_price": 700000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 2000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-TH-120",
+   "group": "Massage Thái",
+   "name": "Massage Thái Trị Liệu Căng Cơ Toàn Diện",
+   "duration_minutes": 120,
+   "retail_price": 880000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 2000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-TH-180",
+   "group": "Massage Thái",
+   "name": "Massage Thái Đặc Biệt Hoàng Gia",
+   "duration_minutes": 180,
+   "retail_price": 1280000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 2000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-4H-060",
+   "group": "Massage 2 Staff",
+   "name": "Massage 4 Tay Đồng Điệu (2 KTV)",
+   "duration_minutes": 60,
+   "retail_price": 980000,
+   "staff_required": "2 KTV",
+   "estimated_cost": 13000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-4H-090",
+   "group": "Massage 2 Staff",
+   "name": "Massage 4 Tay Thư Giãn Chuyên Sâu (2 KTV)",
+   "duration_minutes": 90,
+   "retail_price": 1350000,
+   "staff_required": "2 KTV",
+   "estimated_cost": 18500,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-4H-120",
+   "group": "Massage 2 Staff",
+   "name": "Massage 4 Tay Toàn Diện (2 KTV)",
+   "duration_minutes": 120,
+   "retail_price": 1720000,
+   "staff_required": "2 KTV",
+   "estimated_cost": 24000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-4H-180",
+   "group": "Massage 2 Staff",
+   "name": "Massage 4 Tay Hoàng Gia (2 KTV)",
+   "duration_minutes": 180,
+   "retail_price": 2450000,
+   "staff_required": "2 KTV",
+   "estimated_cost": 32000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-GD-045",
+   "group": "Gội Đầu Dưỡng Sinh",
+   "name": "Gội Đầu Dưỡng Sinh Thư Giãn",
+   "duration_minutes": 45,
+   "retail_price": 320000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 6800,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-GD-060",
+   "group": "Gội Đầu Dưỡng Sinh",
+   "name": "Gội Đầu Dưỡng Sinh & Trị Liệu Cổ Vai Gáy",
+   "duration_minutes": 60,
+   "retail_price": 450000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 8600,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-XH-060",
+   "group": "Xông Hơi Thảo Dược",
+   "name": "Xông Hơi Ướt/Khô Thảo Dược",
+   "duration_minutes": 60,
+   "retail_price": 250000,
+   "staff_required": "Tự do",
+   "estimated_cost": 14000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-XH-090",
+   "group": "Xông Hơi Thảo Dược",
+   "name": "Xông Hơi Thảo Dược & Ngâm Bồn Thuốc Bắc",
+   "duration_minutes": 90,
+   "retail_price": 380000,
+   "staff_required": "Tự do",
+   "estimated_cost": 22000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-VIP-100",
+   "group": "VIP Combo",
+   "name": "VIP Combo 1: Body 60p + Xông Hơi + Gội 45p",
+   "duration_minutes": 100,
+   "retail_price": 950000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 27100,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-VIP-130",
+   "group": "VIP Combo",
+   "name": "VIP Combo 2: Body 90p + Tẩy TB Chết + Xông",
+   "duration_minutes": 130,
+   "retail_price": 1280000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 45250,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-VIP-150",
+   "group": "VIP Combo",
+   "name": "VIP Combo 3: Body 90p + Mặt + Gội + Xông",
+   "duration_minutes": 150,
+   "retail_price": 1580000,
+   "staff_required": "1 - 2 KTV",
+   "estimated_cost": 53850,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-CG-030",
+   "group": "Chăm Sóc Chuyên Biệt",
+   "name": "Chà Gót Chân Làm Mịn Nứt Nẻ",
+   "duration_minutes": 30,
+   "retail_price": 250000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 9100,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-RT-030",
+   "group": "Chăm Sóc Chuyên Biệt",
+   "name": "Ráy Tai Hoàng Gia",
+   "duration_minutes": 30,
+   "retail_price": 220000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 5300,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-LM-045",
+   "group": "Chăm Sóc Chuyên Biệt",
+   "name": "Làm Mặt / Chăm Sóc Da Mặt Dưỡng Ẩm",
+   "duration_minutes": 45,
+   "retail_price": 390000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 13600,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-TB-045",
+   "group": "Chăm Sóc Chuyên Biệt",
+   "name": "Tẩy Tế Bào Chết Toàn Thân Cà Phê",
+   "duration_minutes": 45,
+   "retail_price": 480000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 26000,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-NL-045",
+   "group": "Nails & Eyelash",
+   "name": "Sơn Gel & Chăm Sóc Móng Cao Cấp",
+   "duration_minutes": 45,
+   "retail_price": 280000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 8600,
+   "is_active": true
+  },
+  {
+   "service_code": "SV-EL-060",
+   "group": "Nails & Eyelash",
+   "name": "Nối Mi Thiết Kế Tự Nhiên",
+   "duration_minutes": 60,
+   "retail_price": 420000,
+   "staff_required": "1 KTV",
+   "estimated_cost": 18300,
+   "is_active": true
+  }
+ ],
+ "service_bom": [
+  {
+   "service": "SV-FB-060",
+   "item": "OIL-01",
+   "standard_quantity": 15,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-060",
+   "item": "DIS-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-060",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-060",
+   "item": "LIN-01",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FB-060",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FB-060",
+   "item": "LIN-03",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "OIL-01",
+   "standard_quantity": 20,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "OIL-02",
+   "standard_quantity": 5,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "DIS-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "LIN-01",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "LIN-02",
+   "standard_quantity": 3,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FB-090",
+   "item": "LIN-03",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-FT-060",
+   "item": "OIL-03",
+   "standard_quantity": 20,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FT-060",
+   "item": "SCR-01",
+   "standard_quantity": 30,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FT-060",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-FT-060",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-TH-060",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-TH-060",
+   "item": "LIN-03",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-TH-060",
+   "item": "LIN-01",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-TH-060",
+   "item": "LIN-02",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-GD-045",
+   "item": "SHA-01",
+   "standard_quantity": 25,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-GD-045",
+   "item": "SHA-02",
+   "standard_quantity": 15,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-GD-045",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-GD-045",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-XH-060",
+   "item": "DIS-04",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-XH-060",
+   "item": "FNB-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-XH-060",
+   "item": "LIN-01",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-XH-060",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-CG-030",
+   "item": "BEA-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-CG-030",
+   "item": "SCR-01",
+   "standard_quantity": 20,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-CG-030",
+   "item": "OIL-03",
+   "standard_quantity": 10,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-CG-030",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-RT-030",
+   "item": "BEA-02",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-RT-030",
+   "item": "DIS-03",
+   "standard_quantity": 2,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-RT-030",
+   "item": "LIN-02",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-LM-045",
+   "item": "DIS-02",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-LM-045",
+   "item": "DIS-03",
+   "standard_quantity": 4,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-LM-045",
+   "item": "BEA-03",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-LM-045",
+   "item": "LIN-02",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-TB-045",
+   "item": "SCR-02",
+   "standard_quantity": 60,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-TB-045",
+   "item": "DIS-01",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-TB-045",
+   "item": "LIN-01",
+   "standard_quantity": 2,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-TB-045",
+   "item": "LIN-02",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-NL-045",
+   "item": "BEA-05",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-NL-045",
+   "item": "DIS-03",
+   "standard_quantity": 4,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-NL-045",
+   "item": "LIN-02",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  },
+  {
+   "service": "SV-EL-060",
+   "item": "BEA-04",
+   "standard_quantity": 1,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-EL-060",
+   "item": "DIS-03",
+   "standard_quantity": 2,
+   "note": "Tiêu hao trực tiếp"
+  },
+  {
+   "service": "SV-EL-060",
+   "item": "LIN-02",
+   "standard_quantity": 1,
+   "note": "Đồ vải: Chuyển Sạch -> Đang dùng"
+  }
+ ],
+ "goods_receipts": [
+  {
+   "receipt_code": "PNK-261001-01",
+   "supplier": "NCC-01",
+   "created_by": "NV004",
+   "total_amount": 18500000,
+   "payment_method": "Chuyển khoản Vietcombank",
+   "status": "Đã nhập kho đủ",
+   "created_at": "2026-10-01T08:30:00",
+   "note": "Nhập định kỳ đầu tháng: 5 can tinh dầu bưởi (25.000ml), 10 chai dầu gừng trị liệu (10.000ml), 10 hũ kem massage."
+  },
+  {
+   "receipt_code": "PNK-261002-01",
+   "supplier": "NCC-02",
+   "created_by": "NV003",
+   "total_amount": 31750000,
+   "payment_method": "Công nợ gối đầu 30 ngày",
+   "status": "Đã nhập kho đủ",
+   "created_at": "2026-10-02T09:15:00",
+   "note": "Bổ sung đồ vải mùa cao điểm: 5 thùng khăn trải giường lớn (250 cái), 5 thùng khăn quấn đầu (500 cái), 1 kiện quần áo lụa (50 bộ)."
+  },
+  {
+   "receipt_code": "PNK-261003-01",
+   "supplier": "NCC-04",
+   "created_by": "NV004",
+   "total_amount": 12300000,
+   "payment_method": "Chuyển khoản Vietcombank",
+   "status": "Đã nhập kho đủ",
+   "created_at": "2026-10-03T14:00:00",
+   "note": "Nhập vật tư tiêu hao 1 lần: 20 bịch quần lót giấy (1.000 cái), 25 gói mút rửa mặt bọt biển (300 cái), 20 túi bông tẩy trang."
+  },
+  {
+   "receipt_code": "PNK-261005-01",
+   "supplier": "NCC-01",
+   "created_by": "NV003",
+   "total_amount": 8400000,
+   "payment_method": "Tiền mặt",
+   "status": "Đã nhập kho đủ",
+   "created_at": "2026-10-05T07:45:00",
+   "note": "Nhập bổ sung khẩn cấp: 6 can dầu gội bồ kết (30.000ml), 4 can dầu xả collagen (20.000ml) và 9 hộp trà thảo mộc tiếp khách đón chờ."
+  }
+ ],
+ "stock_movements": [
+  {
+   "code": "TK-001",
+   "item": "OIL-01",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 25000,
+   "balance_after": 25000,
+   "reference_code": "PNK-261001-01",
+   "created_at": "2026-10-01T08:30:00",
+   "note": "Nhập kho 5 can 5L từ Công ty Tinh dầu Thảo dược Miền Trung"
+  },
+  {
+   "code": "TK-002",
+   "item": "OIL-02",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 10000,
+   "balance_after": 10000,
+   "reference_code": "PNK-261001-01",
+   "created_at": "2026-10-01T08:30:00",
+   "note": "Nhập kho 10 chai 1L từ Công ty Tinh dầu Thảo dược Miền Trung"
+  },
+  {
+   "code": "TK-003",
+   "item": "LIN-01",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 250,
+   "balance_after": 250,
+   "reference_code": "PNK-261002-01",
+   "created_at": "2026-10-02T09:15:00",
+   "note": "Nhập 5 thùng khăn cotton cao cấp từ Tổng kho Đồ vải Danang"
+  },
+  {
+   "code": "TK-004",
+   "item": "LIN-02",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 500,
+   "balance_after": 500,
+   "reference_code": "PNK-261002-01",
+   "created_at": "2026-10-02T09:15:00",
+   "note": "Nhập 5 thùng khăn quấn đầu cotton từ Tổng kho Đồ vải Danang"
+  },
+  {
+   "code": "TK-005",
+   "item": "LIN-03",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 50,
+   "balance_after": 50,
+   "reference_code": "PNK-261002-01",
+   "created_at": "2026-10-02T09:15:00",
+   "note": "Nhập 1 kiện quần áo massage lụa cho khách từ Tân Á"
+  },
+  {
+   "code": "TK-006",
+   "item": "DIS-01",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 1000,
+   "balance_after": 1000,
+   "reference_code": "PNK-261003-01",
+   "created_at": "2026-10-03T14:00:00",
+   "note": "Nhập 20 bịch vật tư tiêu hao 1 lần từ Beauty Pro"
+  },
+  {
+   "code": "TK-007",
+   "item": "FNB-01",
+   "movement_type": "Nhập mua NCC",
+   "quantity": 900,
+   "balance_after": 900,
+   "reference_code": "PNK-261005-01",
+   "created_at": "2026-10-05T07:45:00",
+   "note": "Nhập 9 hộp trà thảo dược cung đình phục vụ sảnh chờ đón khách"
+  },
+  {
+   "code": "TK-008",
+   "item": "OIL-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -15,
+   "balance_after": 24985,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Trừ tự động theo BOM ca Massage Body 60p của khách Mai Phương"
+  },
+  {
+   "code": "TK-009",
+   "item": "DIS-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -1,
+   "balance_after": 999,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Xuất 1 quần lót giấy tiêu hao cho ca CA-001"
+  },
+  {
+   "code": "TK-010",
+   "item": "FNB-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -1,
+   "balance_after": 899,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Xuất 1 gói trà pha mời khách tại sảnh đón"
+  },
+  {
+   "code": "TK-011",
+   "item": "LIN-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -2,
+   "balance_after": 248,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Chuyển 2 khăn trải từ Tủ Khăn Sạch sang Trạng thái Đang phục vụ"
+  },
+  {
+   "code": "TK-012",
+   "item": "LIN-02",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -2,
+   "balance_after": 498,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Chuyển 2 khăn quấn từ Tủ Khăn Sạch sang Trạng thái Đang phục vụ"
+  },
+  {
+   "code": "TK-013",
+   "item": "LIN-03",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -1,
+   "balance_after": 49,
+   "reference_code": "CA-261005-001",
+   "created_at": "2026-10-05T08:30:05",
+   "note": "Chuyển 1 bộ quần áo lụa sang Đang phục vụ"
+  },
+  {
+   "code": "TK-014",
+   "item": "OIL-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -20,
+   "balance_after": 24965,
+   "reference_code": "CA-261005-002",
+   "created_at": "2026-10-05T08:45:04",
+   "note": "Trừ tự động theo BOM ca Body 90p của khách Thu Thảo"
+  },
+  {
+   "code": "TK-015",
+   "item": "OIL-02",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -5,
+   "balance_after": 9995,
+   "reference_code": "CA-261005-002",
+   "created_at": "2026-10-05T08:45:04",
+   "note": "Trừ 5ml tinh dầu gừng trị liệu chuyên sâu vùng vai gáy"
+  },
+  {
+   "code": "TK-016",
+   "item": "DIS-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -1,
+   "balance_after": 998,
+   "reference_code": "CA-261005-002",
+   "created_at": "2026-10-05T08:45:04",
+   "note": "Xuất 1 quần lót giấy tiêu hao cho ca VIP 01"
+  },
+  {
+   "code": "TK-017",
+   "item": "LIN-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -2,
+   "balance_after": 246,
+   "reference_code": "CA-261005-002",
+   "created_at": "2026-10-05T08:45:04",
+   "note": "Chuyển 2 khăn trải sang Trạng thái Đang phục vụ"
+  },
+  {
+   "code": "TK-018",
+   "item": "LIN-02",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -3,
+   "balance_after": 495,
+   "reference_code": "CA-261005-002",
+   "created_at": "2026-10-05T08:45:04",
+   "note": "Chuyển 3 khăn quấn/chườm sang Trạng thái Đang phục vụ"
+  },
+  {
+   "code": "TK-019",
+   "item": "OIL-01",
+   "movement_type": "Trừ kho ca dịch vụ",
+   "quantity": -15,
+   "balance_after": 24950,
+   "reference_code": "CA-261005-013",
+   "created_at": "2026-10-05T11:45:02",
+   "note": "Trừ kho khi Lễ tân vừa kích hoạt nhận ca CA-013"
+  },
+  {
+   "code": "TK-020",
+   "item": "OIL-01",
+   "movement_type": "Hoàn trả hủy ca",
+   "quantity": 15,
+   "balance_after": 24965,
+   "reference_code": "CA-261005-013",
+   "created_at": "2026-10-05T11:48:15",
+   "note": "Khách hủy ca đột xuất - Rollback hoàn trả lại 15ml vào kho khả dụng"
+  },
+  {
+   "code": "TK-021",
+   "item": "LIN-01",
+   "movement_type": "Hoàn trả hủy ca",
+   "quantity": 2,
+   "balance_after": 248,
+   "reference_code": "CA-261005-013",
+   "created_at": "2026-10-05T11:48:15",
+   "note": "Chưa dùng đến khăn - Hoàn trả 2 khăn sạch lại Tủ lưu trữ"
+  },
+  {
+   "code": "TK-022",
+   "item": "OIL-02",
+   "movement_type": "Xuất hủy hư hỏng",
+   "quantity": -100,
+   "balance_after": 9895,
+   "reference_code": "BB-261004-01",
+   "created_at": "2026-10-04T17:00:00",
+   "note": "KTV trượt tay làm rơi vỡ lọ chiết 100ml tại phòng Body 02 - Đã lập biên bản"
+  },
+  {
+   "code": "TK-023",
+   "item": "LIN-01",
+   "movement_type": "Xuất giặt ủi",
+   "quantity": -35,
+   "balance_after": 213,
+   "reference_code": "PGN-261004-01",
+   "created_at": "2026-10-04T18:00:00",
+   "note": "Xuất giao 35 khăn bẩn cho Xưởng Giặt Sạch Nhanh đi hấp tiệt trùng"
+  },
+  {
+   "code": "TK-024",
+   "item": "LIN-01",
+   "movement_type": "Nhận đồ sạch",
+   "quantity": 35,
+   "balance_after": 248,
+   "reference_code": "PGN-261004-01",
+   "created_at": "2026-10-05T07:25:00",
+   "note": "Nhận lại 35 khăn sạch tiệt trùng đóng túi màng co tái nhập tủ kho"
+  }
+ ],
+ "service_orders": [
+  {
+   "order_code": "CA-261005-001",
+   "service": "SV-FB-060",
+   "staff": "NV010",
+   "room_number": "Phòng Body 01",
+   "customer": "Chị Mai Phương - 0905.112.334",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T08:30:00",
+   "completed_at": "2026-10-05T09:30:00",
+   "note": "Khách mỏi cơ nhẹ, chọn tinh dầu bưởi ấm, lực massage vừa phải."
+  },
+  {
+   "order_code": "CA-261005-002",
+   "service": "SV-FB-090",
+   "staff": "NV011",
+   "room_number": "Phòng VIP 01",
+   "customer": "Chị Thu Thảo - 0914.889.221",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T08:45:00",
+   "completed_at": "2026-10-05T10:15:00",
+   "note": "Khách văn phòng căng cứng cổ vai gáy, yêu cầu chườm kỹ đá nóng và tinh dầu gừng."
+  },
+  {
+   "order_code": "CA-261005-003",
+   "service": "SV-FT-060",
+   "staff": "NV012",
+   "room_number": "Phòng Foot 02",
+   "customer": "Anh Hoàng Nam - 0935.445.667",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T09:00:00",
+   "completed_at": "2026-10-05T10:00:00",
+   "note": "Khách đi bộ nhiều bị mỏi bắp chân, ngâm chân muối thảo dược nước ấm 42°C."
+  },
+  {
+   "order_code": "CA-261005-004",
+   "service": "SV-TH-060",
+   "staff": "NV013",
+   "room_number": "Phòng Thái 01",
+   "customer": "Chị Cẩm Tiên - 0905.778.112",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T09:15:00",
+   "completed_at": "2026-10-05T10:15:00",
+   "note": "Khách yêu cầu bẻ giãn khớp vừa lực, không bẻ vặn mạnh vùng thắt lưng."
+  },
+  {
+   "order_code": "CA-261005-005",
+   "service": "SV-GD-045",
+   "staff": "NV014",
+   "room_number": "Phòng Gội 01",
+   "customer": "Chị Minh Tuyết - 0918.334.990",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T09:30:00",
+   "completed_at": "2026-10-05T10:15:00",
+   "note": "Gội dầu bồ kết truyền thống, mát xa ấn huyệt đầu nhẹ nhàng thư giãn."
+  },
+  {
+   "order_code": "CA-261005-006",
+   "service": "SV-XH-060",
+   "staff": "NV015",
+   "room_number": "Phòng Xông 01",
+   "customer": "Chị Ngọc Hân - 0903.667.889",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T09:45:00",
+   "completed_at": "2026-10-05T10:45:00",
+   "note": "Khách dùng phòng xông ướt với gói thảo dược bạch đàn chanh xả stress."
+  },
+  {
+   "order_code": "CA-261005-007",
+   "service": "SV-FB-060",
+   "staff": "NV016",
+   "room_number": "Phòng Body 02",
+   "customer": "Chị Thảo Vy - 0979.223.114",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T10:00:00",
+   "completed_at": "2026-10-05T11:00:00",
+   "note": "Khách đang mang thai tháng thứ 5, dùng tư thế nằm nghiêng có gối ôm chuyên dụng."
+  },
+  {
+   "order_code": "CA-261005-008",
+   "service": "SV-LM-045",
+   "staff": "NV017",
+   "room_number": "Phòng Facial 01",
+   "customer": "Chị Thanh Trúc - 0905.556.778",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T10:15:00",
+   "completed_at": "2026-10-05T11:00:00",
+   "note": "Da khách nhạy cảm, đắp mặt nạ làm dịu, tẩy tế bào chết bọt biển êm ái."
+  },
+  {
+   "order_code": "CA-261005-009",
+   "service": "SV-TB-045",
+   "staff": "NV018",
+   "room_number": "Phòng Body 03",
+   "customer": "Chị Bích Phượng - 0912.443.556",
+   "status": "Đã hoàn thành",
+   "started_at": "2026-10-05T10:30:00",
+   "completed_at": "2026-10-05T11:15:00",
+   "note": "Tẩy da chết cà phê toàn thân kết hợp xả nước ấm và thoa kem dưỡng ẩm."
+  },
+  {
+   "order_code": "CA-261005-010",
+   "service": "SV-FB-090",
+   "staff": "NV019",
+   "room_number": "Phòng VIP 02",
+   "customer": "Chị Lan Hương - 0905.889.332",
+   "status": "Đang phục vụ",
+   "started_at": "2026-10-05T11:00:00",
+   "completed_at": null,
+   "note": "Khách chọn phòng VIP tinh dầu quế gừng ấm, đang thực hiện bước đi đá bazan."
+  },
+  {
+   "order_code": "CA-261005-011",
+   "service": "SV-FT-060",
+   "staff": "NV020",
+   "room_number": "Phòng Foot 01",
+   "customer": "Anh Quốc Bảo - 0932.112.778",
+   "status": "Đang phục vụ",
+   "started_at": "2026-10-05T11:15:00",
+   "completed_at": null,
+   "note": "Khách mỏi gót chân, đang ngâm bồn thảo dược kết hợp xoa bóp day huyệt."
+  },
+  {
+   "order_code": "CA-261005-012",
+   "service": "SV-GD-045",
+   "staff": "NV021",
+   "room_number": "Phòng Gội 02",
+   "customer": "Chị Khánh Vân - 0905.998.441",
+   "status": "Đang phục vụ",
+   "started_at": "2026-10-05T11:30:00",
+   "completed_at": null,
+   "note": "Khách chọn dầu gội bồ kết, xả collagen ủ tóc, đang gội đầu nước ấm."
+  },
+  {
+   "order_code": "CA-261005-013",
+   "service": "SV-FB-060",
+   "staff": "NV022",
+   "room_number": "Phòng Body 01",
+   "customer": "Chị Quỳnh Nga - 0913.665.882",
+   "status": "Đã hủy & Hoàn kho",
+   "started_at": "2026-10-05T11:45:00",
+   "completed_at": "2026-10-05T11:48:00",
+   "note": "Khách có điện thoại cơ quan gấp xin về - Lễ tân bấm hủy ca, hệ thống tự hoàn trả 15ml dầu bưởi & khăn sạch vào kho."
+  },
+  {
+   "order_code": "CA-261005-014",
+   "service": "SV-CG-030",
+   "staff": "NV023",
+   "room_number": "Phòng Foot 03",
+   "customer": "Bác Hồng Mai - 0905.334.887",
+   "status": "Đang phục vụ",
+   "started_at": "2026-10-05T12:00:00",
+   "completed_at": null,
+   "note": "Khách cao tuổi nứt nẻ gót chân mùa khô, làm sạch và ngâm muối khoáng làm mềm."
+  }
+ ],
+ "laundry_shipments": [
+  {
+   "shipment_code": "PGN-261004-01",
+   "supplier": "NCC-03",
+   "staff": "NV008",
+   "sent_qty": 90,
+   "detail": "35 khăn trải lớn, 45 khăn quấn đầu, 10 bộ đồ lụa",
+   "sent_date": "2026-10-04T18:00:00",
+   "expected_return_date": "2026-10-05T07:30:00",
+   "actual_return_date": "2026-10-05T07:25:00",
+   "returned_qty": 90,
+   "check_result": "Đủ số lượng, sấy khô tiệt trùng 100°C, đóng gói màng co sạch sẽ",
+   "cost": 450000,
+   "status": "Đã hoàn thành",
+   "note": "Đợt giặt ca tối gom toàn bộ khăn dùng trong ngày 4/10."
+  },
+  {
+   "shipment_code": "PGN-261005-01",
+   "supplier": "NCC-03",
+   "staff": "NV009",
+   "sent_qty": 65,
+   "detail": "25 khăn trải lớn, 35 khăn quấn đầu, 5 bộ đồ lụa",
+   "sent_date": "2026-10-05T12:15:00",
+   "expected_return_date": "2026-10-05T20:00:00",
+   "actual_return_date": null,
+   "returned_qty": 0,
+   "check_result": "Chờ xưởng xử lý giặt hấp và giao trả chiều tối",
+   "cost": 325000,
+   "status": "Đang giặt tại xưởng",
+   "note": "Đợt gom ca trưa sau khi hoàn thành 9 ca phục vụ buổi sáng."
+  }
+ ]
+}

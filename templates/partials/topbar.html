@@ -1,0 +1,32 @@
+{% load static %}
+<style>
+    .tb-topbar { background: #D09D44; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #B8862F; flex-wrap: wrap; gap: 10px; }
+    .tb-left { display: flex; align-items: center; }
+    .tb-btn { background: #E8C888; border: none; padding: 10px 20px; border-radius: 12px; font-weight: 600; font-size: 14px !important; color: #3B2A10 !important; text-decoration: none !important; margin-right: 10px; transition: 0.2s; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+    .tb-btn:hover { background: #F3DCAC; color: #183B3A !important; }
+    .tb-divider { width: 1px; height: 34px; background: #B8862F; margin: 0 14px; }
+    .tb-brand-box { background: #E8C888; border-radius: 10px; padding: 6px 14px; display: flex; align-items: center; gap: 10px; border: 1px solid #C4923C; }
+    .tb-brand-box img { height: 34px; object-fit: contain; }
+    .tb-title { text-align: right; }
+    .tb-title h4 { margin: 0; font-size: 16px !important; font-weight: 800 !important; letter-spacing: 0.8px; text-transform: uppercase; color: #3B2A10; }
+    .tb-title small { font-size: 11px !important; letter-spacing: 1px; color: #5C4320; text-transform: uppercase; font-weight: 600; }
+</style>
+<div class="tb-topbar">
+    <div class="tb-left">
+        <a href="{{ fallback|default:'/management/dashboard/' }}" class="tb-btn"
+           onclick="if(document.referrer){history.back();return false;}">← Quay lại</a>
+        <a href="{{ home_url|default:'/' }}" class="inv-top-btn">🏠 Trang chủ</a>
+        <div class="tb-divider"></div>
+        <div class="tb-brand-box">
+            <img src="{% static 'images/logo (3).png' %}" alt="Sunbaby Logo">
+            <div>
+                <div style="font-size: 13px; font-weight: 800; color: #3B2A10; text-transform: uppercase; line-height: 1.2;">SUN BABY</div>
+                <div style="font-size: 9px; color: #5C4320; text-transform: uppercase;">Relaxing Massage</div>
+            </div>
+        </div>
+    </div>
+    <div class="tb-title">
+        <h4>{{ title }}</h4>
+        <small>{{ subtitle|default:"SUN BABY · SERVICE OPERATIONS" }}</small>
+    </div>
+</div>

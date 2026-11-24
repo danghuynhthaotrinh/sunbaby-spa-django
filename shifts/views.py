@@ -5,25 +5,26 @@ from django.conf import settings
 from django.contrib import messages
 from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
+from django.core.exceptions import PermissionDenied
 from django.db.models import Q
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
+from accounts.permissions import has_module
 from inventory.models import Item, TheKho
 from operations.models import ServiceOrder
 from services.models import ServicePackage
 
 from . import services as svc
 
-# ADMIN / QUẢN LÝ / LỄ TÂN / KTV được thao tác điều phối; THỦ KHO chỉ được xem.
-OPERATE_ROLES = {"ADMIN", "QUAN_LY", "LE_TAN", "KTV"}
+# QUẢN LÝ / LỄ TÂN / KTV được thao tác điều phối; THỦ KHO chỉ được xem (cấu hình tại accounts/permissions.py).
 DRAFT_KEY = "uc4_draft"          # thông tin tiếp nhận + gói đã chọn, đi xuyên 5 màn hình
 
 
 def can_operate(user):
-    return user.is_superuser or getattr(user, "role", "") in OPERATE_ROLES
+    return has_module(user, "shifts_operate")
 
 
 def operator_required(view):
@@ -31,8 +32,7 @@ def operator_required(view):
     @login_required
     def wrapper(request, *args, **kwargs):
         if not can_operate(request.user):
-            messages.error(request, "Vai trò của bạn chỉ được xem, không được thao tác điều phối ca.")
-            return redirect("shifts:dashboard")
+            raise PermissionDenied
         return view(request, *args, **kwargs)
     return wrapper
 
@@ -177,8 +177,7 @@ def start(request):
     # --- POST: xác nhận BẮT ĐẦU CA (UC_4.2 + UC_4.2.1)
     if request.method == "POST":
         if not can_operate(request.user):
-            messages.error(request, "Vai trò của bạn không được bắt đầu ca.")
-            return redirect("shifts:dashboard")
+            raise PermissionDenied
         dv = _draft_view(request)
         if dv is None:
             messages.error(request, "Chưa chọn gói dịch vụ. Hãy chọn gói và kiểm tra tồn kho trước.")
@@ -295,13 +294,12 @@ def deduct(request):
     return render(request, "shifts/deduct.html", ctx)
 
 
-@operator_required
+@login_required
 @require_POST
 def reset_demo(request):
-    if not request.user.is_superuser:
-        messages.error(request, "Chỉ Admin (superuser) mới được reset dữ liệu demo.")
-    else:
-        svc.reset_demo()
-        request.session.pop(DRAFT_KEY, None)
-        messages.success(request, "Đã hoàn kho các ca đang chạy và xóa danh sách ca demo.")
+    if not has_module(request.user, "technical"):
+        raise PermissionDenied
+    svc.reset_demo()
+    request.session.pop(DRAFT_KEY, None)
+    messages.success(request, "Đã hoàn kho các ca đang chạy và xóa danh sách ca demo.")
     return redirect("shifts:dashboard")

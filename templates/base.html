@@ -79,50 +79,73 @@
     <!-- Thanh menu bên trái (Sidebar) -->
     <aside class="spa-sidebar">
         <div class="text-center mb-4 pt-1">
-            <a href="/management/dashboard/" style="text-decoration: none;">
+            <a href="{{ home_url|default:'/' }}" style="text-decoration: none;">
                 <img src="{% static 'images/logo (3).png' %}" alt="Sunbaby Spa" class="img-fluid" style="height: 95px; object-fit: contain;">
             </a>
         </div>
 
         <ul class="spa-sidebar-menu">
+            {% if can.dashboard %}
             <li>
                 <a href="{% url 'uc6_dashboard' %}" class="spa-sidebar-link {% if 'dashboard' in request.path or request.path == '/' %}active-gold{% endif %}">
                     📊 Tổng quan (Dashboard)
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.inventory %}
             <li>
                 <a href="/inventory/" class="spa-sidebar-link {% if '/inventory/' in request.path %}active-gold{% endif %}">
                     📦 Kho & Nhập hàng
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.services %}
             <li>
                 <a href="/services/" class="spa-sidebar-link {% if '/services/' in request.path %}active-gold{% endif %}">
                     💆‍♀️ Dịch vụ & Định mức BOM
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.shifts_view %}
             <li>
                 <a href="{% url 'shifts:dashboard' %}" class="spa-sidebar-link {% if '/shifts/' in request.path %}active-gold{% endif %}">
                     🛎️ Điều phối ca
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.operations %}
             <li>
                 <a href="/operations/" class="spa-sidebar-link {% if '/operations/' in request.path %}active-gold{% endif %}">
                     🧺 Vận hành & Khăn
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.damage_create %}
             <li>
                 <a href="{% url 'damage_create' %}" class="spa-sidebar-link {% if '/management/' in request.path and 'dashboard' not in request.path %}active-gold{% endif %}">
                     ⚠️ Báo hỏng & Đặt hàng PO
                 </a>
             </li>
+            {% endif %}
 
-            {% if request.user.is_superuser or request.user.role == 'QUAN_LY' or request.user.role == 'ADMIN' or request.user.role == 'MANAGER' %}
+            {% if can.accounts or can.technical %}
             <li><hr style="border-color: #3A3F47; margin: 10px 0;"></li>
+            {% endif %}
+
+            {% if can.accounts %}
             <li>
                 <a href="{% url 'user_list' %}" class="spa-sidebar-link {% if '/accounts/users' in request.path %}active-gold{% endif %}">
                     👥 Quản lý phân quyền
                 </a>
             </li>
+            {% endif %}
+
+            {% if can.technical %}
             <li>
                 <a href="/admin/" class="spa-sidebar-admin">
                     ⚙️ Trang Quản trị Admin
